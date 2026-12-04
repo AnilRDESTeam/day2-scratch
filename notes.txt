@@ -1,2 +1,3 @@
 Default Tax Rate: 18%
 Shipping fee: 50
+Free shipping over 1000
